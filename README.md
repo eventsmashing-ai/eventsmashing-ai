@@ -40,8 +40,8 @@ Here are some ideas to get you started:
 <div data-importer="socials" align="center">
   <img src="https://raw.githubusercontent.com/eventsmashing-ai/eventsmashing-ai/refs/heads/main/snake.svg"
 
-    
-    (https://raw.githubusercontent.com/eventsmashing-ai/eventsmashing-ai/refs/heads/main/snake.svg)" height="25" alt="linkedin logo"  />
+    <div data-importer="socials" align="center">
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
 </div>
 
 ###
